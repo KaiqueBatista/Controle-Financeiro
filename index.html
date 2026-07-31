@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Define o conjunto de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site ser responsivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aplicação simples para registrar e acompanhar gastos pessoais.">
+
+    <!-- Título da aba do navegador -->
+    <title>Controle Financeiro</title>
+
+    <!-- Link para o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class = "container">
+  
+    <header>
+     <h1>Controle Financeiro</h1>
+    </header>
+
+    <!-- local de gasto-->
+    <div id="gastos">
+      <p>Local de gasto </p>
+      <input id="local" placeholder="Ex: mercado" autocomplete="off">
+    </div>
+
+    <!-- valor de gasto-->
+    <div id = "campo-valor">
+      <p>Valor gasto </p>
+      <input id="valor" placeholder="Ex: 10,00" inputmode="decimal">
+    </div>
+
+    <!-- lista de gasto-->
+    <div id = "div-lista">
+      <p>Os seus gastos foram:</p>
+      <ul id = "lista-gastos">
+      </ul>
+    </div>
+
+    <!-- total -->
+    <div id = "total-gastos">
+      <h3>Total: R$ <span id="total">0</span></h3>
+    </div>
+
+    <!-- categoria -->
+    <div id="div-categoria">
+    <p>Categoria</p>
+    <div >
+      <input id="categoria" placeholder="Ex: Alimentação" autocomplete="off">
+    </div>
+  </div>
+
+     <!-- botao adicionar-->
+    <div>
+      <button id="botao-adicionar" type="button">Adicionar</button>
+    </div>
+
+
+      <!-- Rodapé -->
+    <footer>
+      <p>© 2026 - Controle Financeiro</p>
+    </footer>
+
+      <!-- Link para o JavaScript -->
+    <script src="script.js"></script>
+ </div>
+</body>
+</html>

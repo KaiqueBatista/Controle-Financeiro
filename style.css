@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 16px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+  text-align: center;
+  color: #054f77;
+  padding: 10px;
+}
+
+/* INPUTS E CAMPOS */
+#gastos, #campo-valor, #div-lista, #div-categoria {
+  margin-bottom: 20px;
+  padding: 5px;
+}
+
+#gastos p, #campo-valor p, #div-categoria p {
+  padding: 10px 0;
+}
+
+#local, #valor, #categoria {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#local:focus, #valor:focus, #categoria:focus {
+  outline: none;
+  border-color: #054f77;
+  box-shadow: 0 0 5px rgba(5, 79, 119, 0.5);
+}
+
+/*BOTÃO ADICIONAR*/
+#botao-adicionar {
+  width: 100%;
+  background: #054f77;
+  color: white;
+  border-radius: 12px;
+  padding: 8px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+#botao-adicionar:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* LISTA DE GASTOS*/
+#lista-gastos li {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column; /* Local em cima, valor + botões abaixo */
+  gap: 8px;
+}
+
+/* Local do gasto separado */
+.local-gasto {
+  font-weight: bold;
+  color: #054f77;
+  display: block;
+}
+
+/* Linha do valor e botões */
+.linha-valor-botoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Mantém responsivo em telas pequenas */
+  gap: 5px;
+}
+
+.valor-gasto {
+  font-size: 1em;
+  font-weight: bold;
+}
+
+/* Botões de ação */
+.editar, .excluir {
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9em;
+  border: 1px solid #ccc;
+}
+
+.editar {
+  background: #0047ab;
+  color: white;
+}
+
+.editar:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.excluir {
+  background: #dc143c;
+  color: white;
+}
+
+.excluir:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/*TOTAL DE GASTOS*/
+#total-gastos {
+  margin-bottom: 15px;
+  color: #054f77;
+  font-weight: bold;
+}
+
+/* RESPONSIVO*/
+@media (max-width: 500px) {
+  body {
+    padding-top: 30px;
+  }
+
+  #botao-adicionar, input {
+    padding: 8px;
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 350px) {
+  body {
+    padding-top: 20px;
+  }
+
+  #botao-adicionar, input {
+    padding: 6px;
+    font-size: 0.9em;
+  }
+
+  #lista-gastos li {
+    flex-wrap: wrap;
+  }
+
+  .linha-valor-botoes {
+    justify-content: flex-start; /* Quebra para caber melhor */
+    gap: 5px;
+  }
+}
+
+footer{
+  font-size: 10px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 10px;
+}
